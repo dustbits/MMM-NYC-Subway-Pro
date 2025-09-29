@@ -1,0 +1,21 @@
+.mta-container { display: grid; gap: .75rem; }
+.stop-block { padding: 6px 8px; border-radius: 10px; background: rgba(255,255,255,.06); }
+.stop-header { margin-bottom: 4px; font-weight: 600; }
+.mta-table { width: 100%; border-collapse: collapse; }
+.mta-table td { padding: 2px 4px; }
+.align-left { text-align: left; } .align-right { text-align: right; }
+.route-td { width: 42px; }
+.route-bullet { display:inline-flex;align-items:center;justify-content:center;width:28px;height:28px;border-radius:50%;font-weight:700;color:#fff;font-size:14px; }
+
+/* Line colors (we include most; you need G + 7 specifically) */
+.route-1,.route-2,.route-3{background:#EE352E}
+.route-4,.route-5,.route-6{background:#00933C}
+.route-7{background:#B933AD}
+.route-A,.route-C,.route-E{background:#0039A6}
+.route-B,.route-D,.route-F,.route-M{background:#FF6319}
+.route-G{background:#6CBE45}
+.route-J,.route-Z{background:#996633}
+.route-N,.route-Q,.route-R,.route-W{background:#FCCC0A;color:#111}
+.route-L,.route-S{background:#A7A9AC;color:#111}
+.route-H{background:#00ADD0}
+.route-SI{background:#0039A6}
